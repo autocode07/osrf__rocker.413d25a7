@@ -133,6 +133,7 @@ class PulseAudio(RockerExtension):
         return self._env_subs
 
     def get_preamble(self, cliargs):
+        """TODO: Implement this function"""
         return ''
 
     def get_snippet(self, cliargs):
