@@ -204,7 +204,8 @@ class User(RockerExtension):
 class Environment(RockerExtension):
     @staticmethod
     def get_name():
-        return 'env'
+        """TODO: Implement this function"""
+        return 'environment'
 
     def __init__(self):
         self.name = Environment.get_name()
